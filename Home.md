@@ -1,7 +1,3 @@
-### [[Module 1 - IP Review]]
-
-### [[Module 2 - VLSM]]
-
-### [[Module 3 - Enterprise DHCP]]
-
 ### [[Basic Cisco IOS Commands]]
+
+![image](https://github.com/user-attachments/assets/d7482e32-4888-4e06-86a6-63586865c2f1)
