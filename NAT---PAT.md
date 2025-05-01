@@ -23,6 +23,6 @@ int fa0/1
 ip nat outside
 access-list 1 permit 10.0.0.0 0.0.0.255
 exit
-ip nat inside source list 1 int g0/1 overload
+ip nat inside source list 1 int fa0/1 overload
 exit
 ```
